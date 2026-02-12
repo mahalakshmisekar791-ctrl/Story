@@ -1,0 +1,201 @@
+Transaction_ID,Timestamp,score,pred_label,Fraud_Label,Transaction_Amount,Merchant_Category,Location,Device_Type,Authentication_Method,reason_codes
+TXN_25624,2023-10-26 09:02:00,0.978946,1,1,94.1,travel,tokyo,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_48702,2023-10-29 11:22:00,0.978728,1,1,77.97,groceries,sydney,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_15039,2023-12-09 08:53:00,0.978694,1,1,15.05,travel,london,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_10749,2023-11-04 18:13:00,0.978388,1,1,64.54,groceries,new york,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_22023,2023-12-03 08:06:00,0.97819,1,1,3.4,groceries,sydney,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_8928,2023-12-02 21:51:00,0.977615,1,1,9.87,electronics,sydney,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_48015,2023-11-14 10:46:00,0.977588,1,1,11.95,groceries,sydney,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_13894,2023-11-15 07:41:00,0.977425,1,1,15.06,travel,london,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_36178,2023-11-26 22:59:00,0.977294,1,1,6.74,restaurants,sydney,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_13300,2023-11-09 07:33:00,0.977289,1,1,56.95,restaurants,tokyo,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_9506,2023-12-24 16:44:00,0.977192,1,1,29.37,travel,mumbai,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_46502,2023-11-30 20:35:00,0.977098,1,1,77.41,restaurants,tokyo,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_2451,2023-12-21 13:10:00,0.976917,1,1,11.25,restaurants,tokyo,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_8264,2023-12-17 14:35:00,0.976759,1,1,26.88,travel,tokyo,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_6476,2023-11-15 10:42:00,0.97658,1,1,0.45,travel,sydney,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_49091,2023-11-27 23:15:00,0.976535,1,1,11.63,restaurants,new york,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_12759,2023-10-29 11:39:00,0.976515,1,1,73.68,groceries,mumbai,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_49848,2023-11-05 11:37:00,0.976262,1,1,63.33,restaurants,sydney,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_17644,2023-12-12 08:37:00,0.976148,1,1,14.6,groceries,sydney,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_9525,2023-12-10 10:41:00,0.975997,1,1,76.75,electronics,london,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_10181,2023-12-07 06:37:00,0.975965,1,1,99.22,travel,london,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_9679,2023-11-08 00:41:00,0.975873,1,1,143.88,clothing,tokyo,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_41035,2023-11-21 07:50:00,0.975856,1,1,158.88,groceries,tokyo,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_8717,2023-12-10 19:39:00,0.975751,1,1,1.16,groceries,sydney,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_21065,2023-11-20 17:50:00,0.975676,1,1,117.39,clothing,new york,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_11534,2023-11-30 09:08:00,0.975646,1,1,127.78,clothing,mumbai,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_20651,2023-12-07 09:14:00,0.975588,1,1,20.82,clothing,mumbai,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_33980,2023-12-01 19:28:00,0.975581,1,1,0.43,groceries,new york,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_42474,2023-11-15 21:28:00,0.975534,1,1,123.82,clothing,sydney,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_17037,2023-12-31 06:21:00,0.975467,1,1,19.06,restaurants,sydney,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_34075,2023-11-04 12:52:00,0.975426,1,1,60.33,groceries,mumbai,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_42685,2023-10-20 12:26:00,0.97538,1,1,97.84,travel,sydney,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_32443,2023-11-08 03:51:00,0.975378,1,1,57.96,travel,sydney,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_17301,2023-12-06 20:31:00,0.975373,1,1,123.18,electronics,london,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_27794,2023-11-10 10:03:00,0.975288,1,1,52.36,groceries,mumbai,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_19401,2023-11-29 23:43:00,0.975275,1,1,46.03,clothing,london,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_43787,2023-10-28 10:25:00,0.97526,1,1,52.03,electronics,tokyo,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_21753,2023-11-16 15:39:00,0.975162,1,1,13.25,restaurants,sydney,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_42307,2023-12-06 21:22:00,0.975073,1,1,55.23,restaurants,new york,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_49640,2023-12-23 17:22:00,0.975034,1,1,7.09,restaurants,sydney,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_32968,2023-12-27 18:21:00,0.975027,1,1,74.4,travel,london,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_22301,2023-12-11 05:33:00,0.975012,1,1,29.04,restaurants,mumbai,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_8197,2023-11-13 12:27:00,0.975007,1,1,73.37,clothing,london,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_18861,2023-12-10 01:36:00,0.975004,1,1,32.55,groceries,tokyo,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_43137,2023-11-12 05:44:00,0.974987,1,1,34.18,clothing,mumbai,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_23862,2023-12-04 13:38:00,0.974804,1,1,250.13,clothing,london,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_13918,2023-12-24 02:48:00,0.974737,1,1,55.85,clothing,new york,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_11129,2023-11-15 07:22:00,0.974639,1,1,8.39,clothing,tokyo,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_38042,2023-12-29 11:56:00,0.974634,1,1,215.66,travel,mumbai,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_7141,2023-12-08 01:08:00,0.974468,1,1,46.46,clothing,sydney,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_20919,2023-11-13 04:24:00,0.974395,1,1,163.58,electronics,london,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_19433,2023-11-17 04:16:00,0.974293,1,1,157.74,electronics,mumbai,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_43784,2023-12-16 10:28:00,0.974164,1,1,20.25,restaurants,tokyo,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_16175,2023-11-17 19:13:00,0.974104,1,1,8.9,travel,tokyo,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_14161,2023-10-28 15:10:00,0.974098,1,1,83.33,travel,london,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_36283,2023-10-24 08:28:00,0.974095,1,1,31.66,restaurants,london,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_35228,2023-12-12 08:08:00,0.974086,1,1,22.59,restaurants,sydney,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_8799,2023-12-04 21:08:00,0.973888,1,1,177.7,clothing,mumbai,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_6320,2023-10-31 22:53:00,0.973804,1,1,5.9,clothing,new york,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_26246,2023-12-18 21:44:00,0.973699,1,1,11.11,travel,mumbai,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_26859,2023-12-21 09:51:00,0.97359,1,1,6.54,clothing,new york,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_35940,2023-11-17 06:06:00,0.97356,1,1,434.11,clothing,mumbai,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_18947,2023-11-12 07:33:00,0.973504,1,1,17.2,groceries,mumbai,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_47973,2023-12-15 12:21:00,0.973371,1,1,209.0,travel,new york,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Transaction_Distance:neg
+TXN_46280,2023-11-13 13:49:00,0.973337,1,1,77.11,restaurants,sydney,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_42661,2023-12-18 00:50:00,0.973293,1,1,98.83,groceries,mumbai,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_18759,2023-11-14 22:11:00,0.973281,1,1,109.36,groceries,new york,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_25431,2023-12-15 08:24:00,0.973272,1,1,143.93,clothing,mumbai,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_27735,2023-11-27 11:46:00,0.973223,1,1,15.89,travel,london,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_37559,2023-10-24 12:52:00,0.973187,1,1,94.55,groceries,mumbai,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_40558,2023-11-13 14:27:00,0.973029,1,1,97.38,restaurants,sydney,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_23017,2023-12-24 12:12:00,0.973003,1,1,50.92,restaurants,london,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_40381,2023-12-01 10:34:00,0.972945,1,1,9.87,clothing,london,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_33662,2023-11-02 15:13:00,0.972944,1,1,12.38,clothing,tokyo,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_15767,2023-11-30 02:41:00,0.972738,1,1,47.4,travel,mumbai,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_952,2023-11-23 14:37:00,0.972736,1,1,97.55,restaurants,new york,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_13128,2023-11-17 15:47:00,0.972697,1,1,66.9,clothing,sydney,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_38901,2023-12-12 19:25:00,0.972695,1,1,99.65,groceries,sydney,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_15627,2023-11-18 21:27:00,0.97249,1,1,90.79,electronics,sydney,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_7363,2023-12-06 01:53:00,0.972435,1,1,9.54,electronics,mumbai,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_26770,2023-12-31 14:51:00,0.972424,1,1,170.44,groceries,mumbai,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_48939,2023-12-07 16:27:00,0.97237,1,1,239.77,clothing,tokyo,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_3512,2023-12-19 05:13:00,0.972344,1,1,20.05,restaurants,mumbai,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_30546,2023-10-25 23:31:00,0.972259,1,1,137.06,groceries,new york,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_44306,2023-11-02 00:00:00,0.97225,1,1,15.33,groceries,sydney,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_5585,2023-10-30 22:46:00,0.972234,1,1,25.46,restaurants,tokyo,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_37779,2023-10-22 09:44:00,0.972208,1,1,305.4,restaurants,new york,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_24564,2023-11-30 07:25:00,0.972141,1,1,34.15,electronics,mumbai,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_3204,2023-12-17 04:11:00,0.972119,1,1,134.67,travel,sydney,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_26954,2023-12-01 21:29:00,0.971999,1,1,137.27,electronics,tokyo,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_32333,2023-12-17 01:32:00,0.971911,1,1,55.05,restaurants,new york,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_46949,2023-11-20 17:53:00,0.971753,1,1,42.44,travel,tokyo,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_32244,2023-11-06 10:22:00,0.971694,1,1,128.28,clothing,tokyo,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_35827,2023-12-20 09:11:00,0.971631,1,1,81.22,travel,sydney,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_31432,2023-11-20 15:41:00,0.971568,1,1,127.7,groceries,new york,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_38717,2023-10-23 03:01:00,0.971546,1,1,167.27,clothing,new york,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_3757,2023-11-28 05:53:00,0.971347,1,1,202.44,clothing,tokyo,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_43328,2023-12-14 13:13:00,0.971328,1,1,5.55,restaurants,new york,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_6286,2023-12-10 02:30:00,0.97125,1,1,9.65,restaurants,london,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_19722,2023-11-12 00:40:00,0.971172,1,1,87.16,groceries,sydney,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_14090,2023-12-25 03:57:00,0.971098,1,1,184.46,clothing,tokyo,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_10629,2023-12-24 17:07:00,0.971073,1,1,7.0,travel,london,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_45523,2023-12-29 12:03:00,0.971049,1,1,118.54,electronics,london,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_8725,2023-12-09 05:50:00,0.970673,1,1,67.03,clothing,london,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_12927,2023-12-22 10:23:00,0.970651,1,1,19.39,electronics,sydney,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_41507,2023-11-28 00:56:00,0.970592,1,1,89.83,electronics,mumbai,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_19841,2023-11-01 02:14:00,0.970576,1,1,76.49,clothing,london,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_21182,2023-12-05 21:54:00,0.970441,1,1,13.22,restaurants,tokyo,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_44759,2023-11-17 22:01:00,0.970431,1,1,60.66,groceries,tokyo,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_4983,2023-12-06 13:09:00,0.970355,1,1,166.63,clothing,sydney,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_30717,2023-12-08 20:42:00,0.970308,1,1,140.52,groceries,tokyo,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_6322,2023-12-09 02:08:00,0.970044,1,1,36.08,restaurants,sydney,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_32710,2023-11-17 22:00:00,0.969876,1,1,115.04,clothing,sydney,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_2766,2023-10-30 08:49:00,0.969739,1,1,63.28,clothing,london,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_42149,2023-12-10 18:34:00,0.969734,1,1,1.69,restaurants,london,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_22280,2023-12-21 11:41:00,0.969687,1,1,7.54,clothing,sydney,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_35451,2023-11-09 07:04:00,0.969614,1,1,100.16,groceries,mumbai,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_13428,2023-11-13 21:07:00,0.969516,1,1,112.02,electronics,mumbai,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_29753,2023-12-27 09:16:00,0.969491,1,1,112.26,clothing,london,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_15187,2023-12-31 19:29:00,0.969382,1,1,123.65,groceries,london,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_10835,2023-12-16 21:14:00,0.969325,1,1,148.06,restaurants,london,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Transaction_Distance:neg
+TXN_1980,2023-11-15 19:46:00,0.969231,1,1,67.35,clothing,new york,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_39429,2023-12-19 18:36:00,0.96909,1,1,43.56,groceries,london,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_12063,2023-12-02 02:22:00,0.968996,1,1,323.05,travel,new york,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_27144,2023-12-14 15:01:00,0.968737,1,1,17.52,electronics,mumbai,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_18030,2023-11-17 11:17:00,0.968635,1,1,53.52,electronics,london,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_27440,2023-12-07 01:10:00,0.96863,1,1,50.45,travel,london,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_38811,2023-12-12 19:50:00,0.968349,1,1,43.66,groceries,tokyo,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_38758,2023-12-09 22:14:00,0.968289,1,1,180.26,travel,london,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Transaction_Distance:neg
+TXN_37341,2023-12-15 22:01:00,0.968236,1,1,139.28,groceries,london,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_12187,2023-10-22 21:53:00,0.968062,1,1,147.81,groceries,tokyo,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_2720,2023-10-26 11:53:00,0.968047,1,1,98.78,clothing,new york,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_45214,2023-10-31 19:16:00,0.967967,1,1,63.71,travel,london,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_4457,2023-12-25 11:45:00,0.967965,1,1,90.69,clothing,mumbai,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_6442,2023-12-06 06:54:00,0.967882,1,1,138.47,restaurants,sydney,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_11509,2023-11-08 07:14:00,0.967831,1,1,107.34,electronics,london,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_11067,2023-12-10 23:38:00,0.967505,1,1,65.14,electronics,sydney,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_17084,2023-12-09 09:27:00,0.967475,1,1,184.08,restaurants,new york,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_32537,2023-10-27 14:41:00,0.967436,1,1,9.49,clothing,sydney,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_14550,2023-12-31 18:57:00,0.967359,1,1,16.68,electronics,tokyo,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_48166,2023-11-23 23:08:00,0.967333,1,1,320.93,groceries,mumbai,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_9620,2023-11-30 15:29:00,0.967069,1,1,24.49,travel,new york,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_17244,2023-11-09 22:12:00,0.966984,1,1,0.16,electronics,mumbai,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_20819,2023-11-21 22:35:00,0.966959,1,1,31.33,travel,mumbai,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_44348,2023-10-24 22:06:00,0.966833,1,1,38.61,clothing,sydney,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_31608,2023-12-20 12:08:00,0.966832,1,1,161.05,travel,tokyo,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_30566,2023-12-19 05:44:00,0.966687,1,1,118.24,restaurants,new york,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_27080,2023-11-08 23:29:00,0.966634,1,1,78.55,restaurants,london,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_33177,2023-12-25 06:04:00,0.966621,1,1,31.63,groceries,london,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_27479,2023-12-02 11:23:00,0.966591,1,1,11.2,groceries,new york,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_41643,2023-11-27 07:20:00,0.966467,1,1,15.22,electronics,mumbai,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_22018,2023-11-27 15:04:00,0.966349,1,1,57.85,electronics,new york,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_39096,2023-12-08 09:32:00,0.966178,1,1,418.13,clothing,sydney,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_45289,2023-11-16 12:07:00,0.96606,1,1,106.35,travel,new york,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_36152,2023-11-22 05:02:00,0.966021,1,1,224.96,groceries,london,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_14600,2023-11-16 02:25:00,0.966012,1,1,75.04,clothing,mumbai,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Transaction_Distance:neg
+TXN_6988,2023-10-24 21:41:00,0.966005,1,1,191.0,clothing,london,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_46030,2023-12-30 22:12:00,0.96597,1,1,27.58,travel,tokyo,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_4974,2023-11-28 16:06:00,0.965949,1,1,217.23,restaurants,mumbai,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_23664,2023-11-20 02:18:00,0.965804,1,1,53.68,groceries,new york,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_21216,2023-12-18 07:43:00,0.965705,1,1,50.67,clothing,new york,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_15557,2023-11-09 13:01:00,0.965664,1,1,18.53,groceries,tokyo,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_47240,2023-12-23 11:36:00,0.965595,1,1,445.61,travel,london,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_16315,2023-11-23 17:42:00,0.965583,1,1,71.49,restaurants,new york,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_37555,2023-11-06 18:45:00,0.965529,1,1,58.72,clothing,new york,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_32464,2023-12-19 09:54:00,0.965453,1,1,100.34,clothing,sydney,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Transaction_Distance:neg
+TXN_45738,2023-11-10 06:52:00,0.965359,1,1,33.27,restaurants,london,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_10846,2023-12-14 22:35:00,0.965358,1,1,169.52,electronics,tokyo,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_16782,2023-11-28 13:42:00,0.965348,1,1,47.8,travel,mumbai,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_49359,2023-10-24 02:11:00,0.965335,1,1,57.34,groceries,mumbai,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_19721,2023-12-05 05:38:00,0.965266,1,1,139.07,restaurants,london,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_3232,2023-11-29 18:25:00,0.965225,1,1,84.61,electronics,new york,mobile,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_38345,2023-11-22 02:30:00,0.965202,1,1,70.46,travel,tokyo,laptop,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_37983,2023-11-29 18:36:00,0.965169,1,1,45.72,groceries,tokyo,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_12420,2023-12-13 00:06:00,0.965115,1,1,109.12,electronics,tokyo,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_27345,2023-12-03 10:04:00,0.965044,1,1,23.61,electronics,sydney,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_26265,2023-12-29 08:25:00,0.965015,1,1,24.38,clothing,london,laptop,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_34143,2023-12-29 17:40:00,0.964981,1,1,48.28,restaurants,sydney,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_49004,2023-11-17 19:26:00,0.964843,1,1,90.23,restaurants,sydney,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_32793,2023-12-25 21:28:00,0.964786,1,1,28.87,electronics,sydney,laptop,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_18960,2023-11-07 22:01:00,0.964701,1,1,4.85,restaurants,new york,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_49078,2023-12-25 15:58:00,0.964669,1,1,298.39,restaurants,sydney,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_23050,2023-12-23 22:29:00,0.964648,1,1,171.49,clothing,london,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_34315,2023-12-18 07:50:00,0.964479,1,1,2.05,clothing,london,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_1213,2023-12-06 18:32:00,0.964415,1,1,82.0,restaurants,mumbai,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_23159,2023-11-09 02:26:00,0.964408,1,1,2.88,groceries,tokyo,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_13904,2023-12-04 09:42:00,0.964381,1,1,24.42,clothing,new york,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_39116,2023-12-12 07:28:00,0.964322,1,1,244.15,restaurants,mumbai,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_3060,2023-11-26 09:45:00,0.964292,1,1,15.46,groceries,london,mobile,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_548,2023-12-24 20:30:00,0.964024,1,1,9.75,travel,sydney,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_39137,2023-12-29 11:42:00,0.963868,1,1,161.29,clothing,tokyo,tablet,biometric,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_12930,2023-11-02 03:49:00,0.963841,1,1,200.16,travel,tokyo,laptop,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_31195,2023-12-31 03:45:00,0.96379,1,1,130.41,electronics,tokyo,tablet,pin,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_14215,2023-12-15 10:57:00,0.963608,1,1,58.29,travel,mumbai,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_12637,2023-10-22 10:24:00,0.963489,1,1,154.86,travel,new york,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_17175,2023-12-02 20:17:00,0.963368,1,1,31.07,electronics,new york,tablet,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_22489,2023-12-31 07:07:00,0.963141,1,1,403.4,groceries,new york,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_17693,2023-11-29 12:05:00,0.962928,1,1,52.12,travel,tokyo,mobile,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_27403,2023-12-26 00:46:00,0.962853,1,1,45.88,clothing,new york,mobile,otp,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg
+TXN_42519,2023-11-19 03:05:00,0.962772,1,1,210.22,travel,new york,tablet,password,Failed_Transaction_Count_7d:pos|Risk_Score:pos|Avg_Transaction_Amount_7d:neg

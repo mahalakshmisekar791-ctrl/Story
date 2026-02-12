@@ -1,0 +1,94 @@
+{
+  "feature_names": [
+    "Account_Balance",
+    "Authentication_Method",
+    "Avg_Transaction_Amount_7d",
+    "Card_Age",
+    "Card_Type",
+    "Daily_Transaction_Count",
+    "Device_Type",
+    "Failed_Transaction_Count_7d",
+    "IP_Address_Flag",
+    "Is_Weekend",
+    "Location",
+    "Merchant_Category",
+    "Previous_Fraudulent_Activity",
+    "Risk_Score",
+    "Transaction_Amount",
+    "Transaction_Distance",
+    "Transaction_Type",
+    "dayofweek",
+    "hour",
+    "is_night",
+    "transaction_balance_ratio"
+  ],
+  "dropped_columns": [
+    "Transaction_ID",
+    "User_ID",
+    "Timestamp"
+  ],
+  "categorical_columns": [
+    "Transaction_Type",
+    "Device_Type",
+    "Location",
+    "Merchant_Category",
+    "Card_Type",
+    "Authentication_Method"
+  ],
+  "label_encoding": {
+    "unknown_category_code": -1,
+    "mappings": {
+      "Transaction_Type": {
+        "atm withdrawal": 0,
+        "bank transfer": 1,
+        "online": 2,
+        "pos": 3
+      },
+      "Device_Type": {
+        "laptop": 0,
+        "mobile": 1,
+        "tablet": 2
+      },
+      "Location": {
+        "london": 0,
+        "mumbai": 1,
+        "new york": 2,
+        "sydney": 3,
+        "tokyo": 4
+      },
+      "Merchant_Category": {
+        "clothing": 0,
+        "electronics": 1,
+        "groceries": 2,
+        "restaurants": 3,
+        "travel": 4
+      },
+      "Card_Type": {
+        "amex": 0,
+        "discover": 1,
+        "mastercard": 2,
+        "visa": 3
+      },
+      "Authentication_Method": {
+        "biometric": 0,
+        "otp": 1,
+        "password": 2,
+        "pin": 3
+      }
+    }
+  },
+  "numeric_transforms": {
+    "Avg_Transaction_Amount_7d": "log1p",
+    "Transaction_Amount": "log1p",
+    "Transaction_Distance": "log1p",
+    "Account_Balance": "standard_scale"
+  },
+  "standard_scaler_params": {
+    "Account_Balance": {
+      "mean": 50328.05488875,
+      "scale": 28824.734807299137
+    }
+  },
+  "decision_threshold": 0.6,
+  "topN": 200
+}

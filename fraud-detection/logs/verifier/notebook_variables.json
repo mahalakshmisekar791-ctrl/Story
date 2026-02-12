@@ -1,0 +1,209 @@
+{
+  "Transaction_Type_counts": {
+    "pos": 12549,
+    "online": 12546,
+    "atm withdrawal": 12453,
+    "bank transfer": 12452
+  },
+  "Device_Type_counts": {
+    "tablet": 16779,
+    "mobile": 16640,
+    "laptop": 16581
+  },
+  "Location_counts": {
+    "tokyo": 10208,
+    "mumbai": 9994,
+    "london": 9945,
+    "sydney": 9938,
+    "new york": 9915
+  },
+  "Merchant_Category_counts": {
+    "clothing": 10033,
+    "groceries": 10019,
+    "travel": 10015,
+    "restaurants": 9976,
+    "electronics": 9957
+  },
+  "Card_Type_counts": {
+    "mastercard": 12693,
+    "visa": 12560,
+    "amex": 12419,
+    "discover": 12328
+  },
+  "Authentication_Method_counts": {
+    "biometric": 12591,
+    "pin": 12586,
+    "password": 12457,
+    "otp": 12366
+  },
+  "risk_score_okay": true,
+  "location_wise_fraud": {
+    "tokyo": 3315,
+    "new york": 3221,
+    "sydney": 3194,
+    "london": 3181,
+    "mumbai": 3156
+  },
+  "top_5_days_fraud": {
+    "23-02-2023": 68,
+    "22-11-2023": 60,
+    "09-05-2023": 60,
+    "29-01-2023": 59,
+    "14-01-2023": 59
+  },
+  "top_5_months_fraud": {
+    "08-2023": 1434,
+    "12-2023": 1396,
+    "01-2023": 1386,
+    "03-2023": 1360,
+    "07-2023": 1354
+  },
+  "fraud_most_common_authentication": "biometric",
+  "day_fraud": {
+    "weekday": 11358,
+    "weekend": 4709
+  },
+  "top_5_card_age_fraud_range": {
+    "80 89": 720,
+    "20 29": 714,
+    "140 149": 711,
+    "70 79": 704,
+    "30 39": 698
+  },
+  "location_wise_fraud_card_types": {
+    "london_amex": 819,
+    "london_discover": 809,
+    "mumbai_discover": 805,
+    "mumbai_amex": 790,
+    "new york_visa": 851,
+    "new york_discover": 796,
+    "sydney_amex": 821,
+    "sydney_mastercard": 821,
+    "tokyo_mastercard": 865,
+    "tokyo_discover": 835
+  },
+  "SEED": 123,
+  "dataset_shape": "50000 x 21",
+  "columns_seen": [
+    "Transaction_ID",
+    "User_ID",
+    "Transaction_Amount",
+    "Transaction_Type",
+    "Timestamp",
+    "Account_Balance",
+    "Device_Type",
+    "Location",
+    "Merchant_Category",
+    "IP_Address_Flag",
+    "Previous_Fraudulent_Activity",
+    "Daily_Transaction_Count",
+    "Avg_Transaction_Amount_7d",
+    "Failed_Transaction_Count_7d",
+    "Card_Type",
+    "Card_Age",
+    "Transaction_Distance",
+    "Authentication_Method",
+    "Risk_Score",
+    "Is_Weekend",
+    "Fraud_Label"
+  ],
+  "target_name": "Fraud_Label",
+  "id_columns": [
+    "Transaction_ID",
+    "User_ID"
+  ],
+  "duplicate_row_count": 0,
+  "duplicate_transaction_id_count": 0,
+  "missing_by_column": {},
+  "numeric_summary_train": {
+    "Transaction_Amount": {
+      "median": 70.18,
+      "p1": 1.02,
+      "p99": 454.29
+    },
+    "Account_Balance": {
+      "median": 50509.44,
+      "p1": 1403.41,
+      "p99": 98992.74
+    },
+    "Avg_Transaction_Amount_7d": {
+      "median": 256.87,
+      "p1": 15.05,
+      "p99": 495.1
+    },
+    "Transaction_Distance": {
+      "median": 2498.01,
+      "p1": 52.54,
+      "p99": 4954.62
+    },
+    "Risk_Score": {
+      "median": 0.5,
+      "p1": 0.01,
+      "p99": 0.99
+    }
+  },
+  "category_levels_snapshot": {
+    "Transaction_Type": {
+      "top_value": "pos",
+      "count": 10084
+    },
+    "Device_Type": {
+      "top_value": "tablet",
+      "count": 13367
+    },
+    "Card_Type": {
+      "top_value": "mastercard",
+      "count": 10136
+    },
+    "Merchant_Category": {
+      "top_value": "clothing",
+      "count": 8063
+    },
+    "Authentication_Method": {
+      "top_value": "pin",
+      "count": 10064
+    },
+    "Location": {
+      "top_value": "tokyo",
+      "count": 8152
+    }
+  },
+  "weekend_consistency_flag": false,
+  "weekend_mismatch_rate": 0.4151,
+  "wide_range_cols": [
+    "Account_Balance",
+    "Avg_Transaction_Amount_7d",
+    "Transaction_Amount",
+    "Transaction_Distance"
+  ],
+  "train_time_range": {
+    "start": "2023-01-01T00:01:00",
+    "end": "2023-10-19T20:08:00"
+  },
+  "eval_time_range": {
+    "start": "2023-10-19T20:16:00",
+    "end": "2023-12-31T23:50:00"
+  },
+  "unparseable_timestamp_count": 0,
+  "split_sizes": "40000:10000",
+  "high_balance_user_common": {
+    "Transaction_Type": "bank transfer",
+    "Merchant_Category": "restaurants",
+    "Location": "tokyo",
+    "Card_Type": "mastercard"
+  },
+  "len_hb_df": 5314,
+  "most_used": {
+    "Transaction_Type": "pos",
+    "Device_Type": "tablet",
+    "Location": "sydney",
+    "Merchant_Category": "travel",
+    "Card_Type": "amex",
+    "Authentication_Method": "biometric",
+    "average_transaction_amount": 97.71,
+    "average_account_balance": 49412.66
+  },
+  "len_elig_df": 146,
+  "most_common_hour": 16,
+  "threshold": 0.6
+}
